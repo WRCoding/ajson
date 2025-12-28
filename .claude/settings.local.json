@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(find:*)",
+      "Bash(npm run build:*)",
+      "Bash(wc:*)",
+      "Bash(xargs ls:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: AJSON - JSON Editor\n\nFeatures:\n- Monaco editor with auto-complete\n- Multi-tab editing\n- History panel (saves last 10 JSONs)\n- Format / Compress / Copy\n- Fold / Unfold all\n- JSON structure preview\n- JSON to Java entity conversion with export\n- Dark/Light theme\n- LocalStorage persistence\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n)\")"
+    ]
+  }
+}

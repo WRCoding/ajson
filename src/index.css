@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --json-string: #059669;
+  --json-number: #D97706;
+  --json-boolean: #7C3AED;
+  --json-null: #7C3AED;
+  --json-key: #1F2937;
+  --json-bracket: #6B7280;
+}
+
+.dark {
+  --json-string: #34D399;
+  --json-number: #FBBF24;
+  --json-boolean: #A78BFA;
+  --json-null: #A78BFA;
+  --json-key: #93C5FD;
+  --json-bracket: #94A3B8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', Monaco, Consolas, monospace;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}
+
+/* 树节点行高亮 */
+.tree-node-row:hover {
+  background: rgba(59, 130, 246, 0.05);
+}
+
+.dark .tree-node-row:hover {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.tree-node-row.selected {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.dark .tree-node-row.selected {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+/* 过渡动画 */
+.expand-icon {
+  transition: transform 0.15s ease;
+}
+
+.expand-icon.expanded {
+  transform: rotate(90deg);
+}
